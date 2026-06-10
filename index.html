@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>GUESS THE NUMBER</h1>
+
+    <div class="timer">
+        Time Left: <span id="timer">5</span>
+    </div>
+
+    <div class="buttons" id="buttons"></div>
+
+    <div class="result-box">
+        <p>Your Number: <span id="userNumber">-</span></p>
+        <p>Real Number: <span id="realNumber">-</span></p>
+        <p id="result">Select a Number</p>
+    </div>
+
+    <h2>History</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Selected</th>
+                <th>Real</th>
+                <th>Result</th>
+            </tr>
+        </thead>
+        <tbody id="history"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
